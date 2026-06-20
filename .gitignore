@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# IDE / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime outputs and debug artifacts
+debug_*.png
+debug_recognition*/
+output_result.png
+plate_warped.png
+detection_results.txt
+*.log
+
+# Large datasets and archives
+data/CCPD2020/
+data/CCPD2020.zip
+data/**/*.zip
+data/excess_data_backup/
+data/train_chars_dataset/
+data/raw_test_images/*
+
+# Keep project data/model placeholders if needed
+!data/raw_test_images/
+!data/raw_test_images/ccpd_my/
+!data/raw_test_images/ccpd_my/*.jpg
+!models/*.npz
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets/
